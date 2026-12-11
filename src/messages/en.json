@@ -70,14 +70,14 @@
       "tech_3": "tailwind",
       "tech_4": "postgres"
     },
-    "img_to_text": {
-      "name": "Img to text Converter",
-      "description": "App to convert images to text, supports multiple types of images and is powered by Tesseract and its ability to detect more than 100 languages. It also has login functionality, so you can save the log of the transformations to text that are performed.",
-      "pageImg": "/imgtotext.webp",
-      "alt": " Image of the Img to Text application interface",
-      "link_1_url": "https://github.com/marcozsh/img-to-text",
-      "link_1_type": "1",
-      "link_2_url": "https://img-to-text-eta.vercel.app/home",
+    "rafaelaymarco": {
+      "name": "Rafaela & Marco",
+      "description": "Web platform developed for Rafaela and Marco's wedding, held in Frutillar. Initially used as a digital invitation, it now serves as a photo gallery of the event. Features a couple's story section, celebration details, and a photo gallery organized into categories (Ceremony, Making Of, Us, and Session), with over 300 photos hosted via Supabase Storage.",
+      "pageImg": "/rafaela&marco.webp",
+      "alt": "Image of the Rafaela & Marco website",
+      "link_1_url": "",
+      "link_1_type": "",
+      "link_2_url": "https://rafaelaymarco.cl/",
       "link_2_type": "2",
       "tech_1": "ts",
       "tech_2": "nextjs",
