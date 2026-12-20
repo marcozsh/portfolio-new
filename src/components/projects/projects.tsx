@@ -6,17 +6,38 @@ import {
   TailwindSvg,
   TypeScriptSvg,
   PostgresSvg,
+  WindowsSvg,
 } from "@/data/svgs";
+import { rust, gpui } from "@/data/links";
 
 export default function Projects() {
   const t = useTranslations("projects");
-  const keys = ["agendapuntosaludconsciente","rafaelaymarco", "computecnicos"] as const;
+  const keys = ["agendapuntosaludconsciente","rafaelaymarco", "rustexplorer"] as const;
 
   const techMapping = {
     ts: <TypeScriptSvg />,
     nextjs: <NextJsSvg />,
     tailwind: <TailwindSvg />,
     postgres: <PostgresSvg />,
+    rust: (
+      <img
+        src={rust}
+        alt="Rust"
+        className="h-7 w-auto"
+        loading="lazy"
+        decoding="async"
+      />
+    ),
+    gpui: (
+      <img
+        src={gpui}
+        alt="GPUI"
+        className="h-7 w-auto"
+        loading="lazy"
+        decoding="async"
+      />
+    ),
+    windows: <WindowsSvg />,
   };
 
   return (

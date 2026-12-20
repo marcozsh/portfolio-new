@@ -20,3 +20,7 @@ export const postgres =
   "https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white";
 export const php =
   "https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white";
+export const rust = 
+   "https://shields.io/badge/-Rust-B7410E?style=flat&logo=rust"
+export const gpui =
+   "https://shields.io/badge/-gpui-131313?style=flat&logo=rust"

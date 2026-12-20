@@ -84,19 +84,19 @@
       "tech_3": "tailwind",
       "tech_4": "postgres"
     },
-    "computecnicos": {
-      "name": "Computecnicos",
-      "description": "Lading page for a computer technical service, showing customer ratings, with contact form and service ranking system.",
-      "pageImg": "/computecnicos.webp",
-      "alt": "Image of the Computecnicos landing page",
-      "link_1_url": "https://github.com/marcozsh/computecnicos",
+    "rustexplorer": {
+      "name": "RustExplorer",
+      "description": "Desktop file manager for Windows written in Rust with GPUI. Fast, lightweight and native, it includes dual pane, tabs, history, built-in compression and archive browsing (ZIP, 7Z, RAR, TAR, TAR.GZ), Quick Look previews, fuzzy and content search, color tags, bulk rename, drag and drop with Windows Explorer, MTP phone support, and Light, Dark and System themes, with portable and installer builds.",
+      "pageImg": "/rustexplorer.webp",
+      "alt": "Image of the RustExplorer desktop application interface",
+      "link_1_url": "https://github.com/marcozsh/rustexplorer",
       "link_1_type": "1",
-      "link_2_url": "https://computecnicos.vercel.app/home",
+      "link_2_url": "https://rustexplorer.marcozsh.dev/",
       "link_2_type": "2",
-      "tech_1": "ts",
-      "tech_2": "nextjs",
-      "tech_3": "tailwind",
-      "tech_4": "postgres"
+      "tech_1": "rust",
+      "tech_2": "gpui",
+      "tech_3": "",
+      "tech_4": ""
     }
   },
   "experience": {
