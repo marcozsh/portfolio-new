@@ -2,7 +2,7 @@ export function NextJsSvg() {
   return (
     <svg width="78" height="28" role="img">
       <g shapeRendering="crispEdges">
-        <rect width="78" height="28" fill="white" />
+        <rect width="78" height="28" rx="4.2" fill="white" />
       </g>
       <g
         fill="#fff"
@@ -43,7 +43,7 @@ export function TypeScriptSvg() {
     >
       <title>TYPESCRIPT</title>
       <g shapeRendering="crispEdges">
-        <rect width="126.5" height="28" fill="#007acc" />
+        <rect width="126.5" height="28" rx="4.2" fill="#007acc" />
       </g>
       <g
         fill="#fff"
@@ -85,7 +85,7 @@ export function TailwindSvg() {
     >
       <title>TAILWINDCSS</title>
       <g shapeRendering="crispEdges">
-        <rect width="138.75" height="28" fill="#38b2ac" />
+        <rect width="138.75" height="28" rx="4.2" fill="#38b2ac" />
       </g>
       <g
         fill="#fff"
@@ -116,6 +116,40 @@ export function TailwindSvg() {
   );
 }
 
+export function WindowsSvg() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="112"
+      height="28"
+      role="img"
+    >
+      <title>WINDOWS</title>
+      <g shapeRendering="crispEdges">
+        <rect width="112" height="28" rx="4.2" fill="#0078d4" />
+      </g>
+      <g
+        fill="#fff"
+        textAnchor="middle"
+        fontFamily="Verdana,Geneva,DejaVu Sans,sans-serif"
+        textRendering="geometricPrecision"
+        fontSize="100"
+      >
+        <text
+          transform="scale(.1)"
+          x="560"
+          y="175"
+          textLength="960"
+          fill="#fff"
+          fontWeight="bold"
+        >
+          WINDOWS
+        </text>
+      </g>
+    </svg>
+  );
+}
+
 export function PostgresSvg() {
   return (
     <svg
@@ -126,7 +160,7 @@ export function PostgresSvg() {
     >
       <title>POSTGRES</title>
       <g shapeRendering="crispEdges">
-        <rect width="113" height="28" fill="#316192" />
+        <rect width="113" height="28" rx="4.2" fill="#316192" />
       </g>
       <g
         fill="#fff"

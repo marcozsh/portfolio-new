@@ -84,19 +84,19 @@
       "tech_3": "tailwind",
       "tech_4": "postgres"
     },
-    "computecnicos": {
-      "name": "Computecnicos",
-      "description": "Lading page para un servicio técnico de computadoras, donde se muestran las calificaciones de los clientes, con formulario de contacto y sistema de ranking de servicios.",
-      "pageImg": "/computecnicos.webp",
-      "alt": "Imagen de la página de inicio de computecnicos",
-      "link_1_url": "https://github.com/marcozsh/computecnicos",
+    "rustexplorer": {
+      "name": "RustExplorer",
+      "description": "Explorador de archivos de escritorio para Windows escrito en Rust con GPUI. Rápido, ligero y nativo, incluye doble panel, pestañas, historial, compresión integrada y navegación de archivos (ZIP, 7Z, RAR, TAR, TAR.GZ), vista previa Quick Look, búsqueda difusa y de contenido, etiquetas de color, renombrado masivo, drag and drop con el Explorador de Windows, soporte para teléfonos MTP y temas Light, Dark y System, con versiones portable e instalador.",
+      "pageImg": "/rustexplorer.webp",
+      "alt": "Imagen de la interfaz de la aplicación de escritorio RustExplorer",
+      "link_1_url": "https://github.com/marcozsh/rustexplorer",
       "link_1_type": "1",
-      "link_2_url": "https://computecnicos.vercel.app/home",
+      "link_2_url": "https://rustexplorer.marcozsh.dev/",
       "link_2_type": "2",
-      "tech_1": "ts",
-      "tech_2": "nextjs",
-      "tech_3": "tailwind",
-      "tech_4": "postgres"
+      "tech_1": "rust",
+      "tech_2": "gpui",
+      "tech_3": "",
+      "tech_4": ""
     }
   },
   "experience": {
